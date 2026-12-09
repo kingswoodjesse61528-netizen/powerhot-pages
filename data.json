@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "site": "电力资讯台",
- "generatedAt": "2026-12-09T08:00:04+08:00",
+ "generatedAt": "2026-12-09T18:15:52+08:00",
  "machine": "Air",
  "today": "2026-12-09",
  "daily": {
@@ -54,26 +54,6 @@
    "source": "国家能源局·首页动态",
    "url": "https://www.nea.gov.cn/20261204/422b8eecefb5469aaa6b6f00ee060364/c.html",
    "publishedAt": "2026-12-04T09:40:37.000Z"
-  },
-  {
-   "title": "广东电力交易中心发布《广东电力中长期市场实施细则（2027 年V1.0版）》",
-   "summary": "广东电力交易中心于2026-12-02发布《广东电力中长期市场实施细则（2027 年V1.0版）》，通知各经营主体知悉。材料未提供实施细则的具体内容。原文链接：https://mp.weixin.qq.com/s?",
-   "reason": null,
-   "category": "policy",
-   "score": 74,
-   "source": "广东电力交易中心·公众号",
-   "url": "https://mp.weixin.qq.com/s?__biz=MzI3NDY4NzE2Ng==&mid=2247523231&idx=3&sn=b1229dc29179b5125727346123de9662&chksm=ea8f718e72e14ddeb52fe38957ecda24e6c39a84c245f68843d4142b88dfc11bd0f488b74990",
-   "publishedAt": "2026-12-02T09:52:29.000Z"
-  },
-  {
-   "title": "广东电力交易中心发布开展广东电力市场2027年度批发交易的通知",
-   "summary": "广东电力交易中心于2026年12月2日发布关于开展广东电力市场2027年度批发交易的通知，请各经营主体知悉。材料未提供交易安排等通知全文内容，原文链接为https://mp.weixin.qq.com/s?",
-   "reason": null,
-   "category": "policy",
-   "score": 62,
-   "source": "广东电力交易中心·公众号",
-   "url": "https://mp.weixin.qq.com/s?__biz=MzI3NDY4NzE2Ng==&mid=2247523231&idx=1&sn=9693f7869e67c066f796b2a5126cc288&chksm=ea4879b1c6ee0687cee7926321283116d7848d39e9690179658904b971f2891696d9a147d751",
-   "publishedAt": "2026-12-02T09:52:29.000Z"
   }
  ],
  "hot": []
