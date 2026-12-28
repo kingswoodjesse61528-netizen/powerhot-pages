@@ -1,8 +1,8 @@
 {
  "schema": 1,
  "site": "电力资讯台",
- "generatedAt": "2026-12-29T00:04:39+08:00",
- "machine": "mini",
+ "generatedAt": "2026-12-29T00:52:12+08:00",
+ "machine": "Air",
  "today": "2026-12-29",
  "daily": {
   "date": "2026-12-25",
@@ -66,16 +66,6 @@
    "source": "国家能源局·首页动态",
    "url": "https://www.nea.gov.cn/20261222/a302c83782e64c228c4007fb5c72b821/c.html",
    "publishedAt": "2026-12-22T06:19:54.000Z"
-  },
-  {
-   "title": "欧盟天然气库存降至2012年以来同期最低水平",
-   "summary": "EIA于2026年12月21日分析称，截至12月14日，欧盟天然气库存处于2012年以来同期最低水平，10月31日储气设施约为75%满，低于2025年同期的81%。补库缓慢与霍尔木兹海峡LNG运输受阻、夏季发电用气增加及进口来源收窄有关；欧盟LNG进口量从3月的16.1 Bcf/d降至7月的9.8 Bcf/d，11月美国LNG进口量回升至8.8 Bcf/d。",
-   "reason": "数据串联储气进度、美国与俄罗斯LNG流量及霍尔木兹海峡扰动，可用于研判欧洲冬季供气与现货采购压力。",
-   "category": "fuel",
-   "score": 79,
-   "source": "EIA Today in Energy",
-   "url": "https://www.eia.gov/todayinenergy/detail.php?id=68645",
-   "publishedAt": "2026-12-21T14:00:00.000Z"
   }
  ],
  "hot": []
